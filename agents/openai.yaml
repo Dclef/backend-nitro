@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend Nitro"
+  short_description: "Build clean Nitro and h3 backend APIs and services"
+  default_prompt: "Use $backend-nitro to implement or refine a Nitro/h3 backend endpoint, service, middleware, plugin, or data-access flow."
